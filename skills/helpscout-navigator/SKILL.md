@@ -16,9 +16,9 @@ Follow these steps IN ORDER. Do not skip ahead.
 ### Step 1: Check if MCP Tools are Available
 
 Look for these tools in your available tools:
-- `mcp__helpscout__searchInboxes`
-- `mcp__helpscout__searchConversations`
-- `mcp__helpscout__comprehensiveConversationSearch`
+- `mcp__plugin_helpscout-navigator_helpscout__searchInboxes`
+- `mcp__plugin_helpscout-navigator_helpscout__searchConversations`
+- `mcp__plugin_helpscout-navigator_helpscout__comprehensiveConversationSearch`
 
 **If tools ARE available:** ✅ Skip to "Critical Rules" section. You're ready to go.
 
